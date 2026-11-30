@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.3.0](https://github.com/runapi-ai/seedream/releases/tag/v0.3.0) - 2026-11-30
+
+### Added
+- Support the three public Seedream 5.5 model IDs, output resolution and background controls, and layer decomposition image limits and text recognition.
+
+
 ## [v0.2.11](https://github.com/runapi-ai/seedream/releases/tag/v0.2.11) - 2026-08-12
 
 ### Added

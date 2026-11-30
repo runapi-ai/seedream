@@ -78,6 +78,9 @@ const url = result.images[0].url;
 - [5 pro text to image](https://runapi.ai/models/seedream/5-pro-text-to-image)
 - [5 pro edit](https://runapi.ai/models/seedream/5-pro-edit)
 - [5 pro layer decomposition](https://runapi.ai/models/seedream/5-pro-layer-decomposition)
+- [5.5 text to image](https://runapi.ai/models/seedream/5.5-text-to-image)
+- [5.5 edit](https://runapi.ai/models/seedream/5.5-edit)
+- [5.5 layer decomposition](https://runapi.ai/models/seedream/5.5-layer-decomposition)
 - [v4 text to image](https://runapi.ai/models/seedream/v4-text-to-image)
 - [v4 edit](https://runapi.ai/models/seedream/v4-edit)
 
